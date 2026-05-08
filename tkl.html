@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Daftar Akun</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            height: 100vh;
+            background: url('4c9f6b554fcabad2a27b5287a201fbfb.jpg') no-repeat center center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        body::before {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            top: 0;
+            left: 0;
+        }
+
+        .container {
+            position: relative;
+            width: 350px;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            z-index: 1;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            font-size: 14px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        .payment-options {
+            margin-top: 10px;
+        }
+
+        .payment-options label {
+            display: block;
+            margin-bottom: 5px;
+            cursor: pointer;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #4facfe;
+            border: none;
+            color: white;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #3a8be0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Daftar Akun</h2>
+
+        <form>
+            <div class="form-group">
+                <label>Nama Lengkap</label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" required>
+            </div>
+
+            <div class="form-group">
+                <label>Username</label>
+                <input type="text" required>
+            </div>
+
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" required>
+            </div>
+
+            <div class="form-group">
+                <label>Konfirmasi Password</label>
+                <input type="password" required>
+            </div>
+
+            <div class="form-group">
+                <label>Pilih Metode Pembayaran</label>
+                <div class="payment-options">
+                    <label><input type="radio" name="payment" value="BCA"> BCA</label>
+                    <label><input type="radio" name="payment" value="BNI"> BNI</label>
+                    <label><input type="radio" name="payment" value="DANA"> DANA</label>
+                    <label><input type="radio" name="payment" value="GOPAY"> GoPay</label>
+                </div>
+            </div>
+
+            <button type="submit">Daftar</button>
+        </form>
+    </div>
+
+</body>
+</html>
